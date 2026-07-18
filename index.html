@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartConnect — Tap. Connect. Share.</title>
+<meta name="description" content="SmartConnect is an offline peer-to-peer digital business card app. Share your contact instantly over NFC, Bluetooth or QR — no internet, no servers, your data stays on your phone.">
+<style>
+  :root{--v:#4F46E5;--v2:#6D28D9;--c:#06B6D4;--ink:#0f172a;--mut:#64748b;--bg:#ffffff;--card:#f8fafc;--line:#e2e8f0}
+  @media (prefers-color-scheme:dark){:root{--ink:#e5e7eb;--mut:#94a3b8;--bg:#0b1020;--card:#141a2e;--line:#26304a}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  header{text-align:center;padding:64px 20px 40px;background:linear-gradient(135deg,var(--v2),var(--v) 55%,var(--c));color:#fff}
+  header .logo{width:112px;height:112px;border-radius:26px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+  header h1{margin:18px 0 6px;font-size:2.2rem;letter-spacing:-.5px}
+  header p{margin:0;opacity:.92;font-size:1.05rem}
+  .cta{display:inline-block;margin-top:22px;background:#fff;color:var(--v);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:40px 0}
+  .f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .f .e{font-size:1.7rem}
+  .f h3{margin:.5rem 0 .3rem;font-size:1.05rem}
+  .f p{margin:0;color:var(--mut);font-size:.94rem}
+  h2{margin-top:48px;font-size:1.5rem}
+  .privacy{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:20px}
+  footer{text-align:center;color:var(--mut);font-size:.9rem;padding:40px 20px 60px;border-top:1px solid var(--line);margin-top:48px}
+  footer a{color:var(--v);text-decoration:none;margin:0 10px}
+  .chips span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:4px;font-size:.85rem;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SmartConnect logo">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D28D9"/><stop offset=".5" stop-color="#4F46E5"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+      <linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E0E7FF"/></linearGradient>
+    </defs>
+    <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+    <g stroke="#fff" stroke-linecap="round" fill="none">
+      <path d="M360 170 a120 120 0 0 1 0 172" stroke-width="20" opacity=".35"/>
+      <path d="M336 200 a80 80 0 0 1 0 112" stroke-width="20" opacity=".6"/>
+      <path d="M312 228 a42 42 0 0 1 0 56" stroke-width="20" opacity=".9"/>
+    </g>
+    <path d="M300 176 c0 -34 -30 -58 -74 -58 c-46 0 -78 26 -78 62 c0 34 26 52 74 62 c40 8 56 16 56 34 c0 20 -22 34 -54 34 c-34 0 -58 -16 -66 -40" fill="none" stroke="url(#mk)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="150" cy="180" r="18" fill="#22D3EE"/><circle cx="300" cy="332" r="18" fill="#A78BFA"/>
+  </svg>
+  <h1>SmartConnect</h1>
+  <p>Tap. Connect. Share. — your digital business card, 100% offline.</p>
+  <a class="cta" href="https://github.com/pankaj-pkj/SmartConnect/releases/tag/latest-apk">Download the app</a>
+</header>
+
+<div class="wrap">
+  <div class="grid">
+    <div class="f"><div class="e">📶</div><h3>NFC Tap</h3><p>Touch two phones together and your card is shared in an instant — no app store link, no typing.</p></div>
+    <div class="f"><div class="e">🔵</div><h3>Bluetooth Nearby</h3><p>Discover people around you and exchange cards once both sides allow — a real BLE handshake.</p></div>
+    <div class="f"><div class="e">🌈</div><h3>Colourful QR</h3><p>Every phone can scan a QR — the universal fallback when tapping isn't possible.</p></div>
+    <div class="f"><div class="e">🔒</div><h3>Mutual Privacy</h3><p>A field is shared only when <b>both</b> people keep it visible. Your data stays on your device.</p></div>
+    <div class="f"><div class="e">✅</div><h3>Verified Numbers</h3><p>Optional phone verification via Truecaller. Unverified numbers require a double-allow before they're shared.</p></div>
+    <div class="f"><div class="e">🎨</div><h3>Custom Cards</h3><p>Pick from animated card styles, colours and reveal animations to make your card yours.</p></div>
+  </div>
+
+  <h2>Built for privacy</h2>
+  <div class="privacy">
+    <p>SmartConnect works <b>entirely offline</b> for its core features. Your card and the cards you receive are stored <b>only on your phone</b>. There is no SmartConnect account, no cloud database, and we never sell or share your data. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a> for details.</p>
+  </div>
+
+  <h2>How sharing works</h2>
+  <div class="chips">
+    <span>1 · Create your card</span>
+    <span>2 · Tap / scan / connect nearby</span>
+    <span>3 · Both sides allow</span>
+    <span>4 · Cards exchanged & saved offline</span>
+  </div>
+</div>
+
+<footer>
+  <div><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></div>
+  <p style="margin-top:12px">© 2026 Codian Studio · Contact: <a href="mailto:studiocodian@gmail.com">studiocodian@gmail.com</a></p>
+</footer>
+</body>
+</html>
